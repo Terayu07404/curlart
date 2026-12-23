@@ -1,0 +1,30 @@
+# OS & Finder metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Editors & local tooling
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.log
+
+# Node / temporary build artifacts (if added later)
+node_modules/
+dist/
+.env
+.env.*
+
+# Private draft copy & design reference files (keep local only)
+/a.png
+/b.png
+/color.jpg
+/line.png
+/landing page.rtf
+/服務項目.html
+/講師經歷.html
+/聯絡方式.html
