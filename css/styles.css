@@ -508,6 +508,7 @@ body.page-studio .site-header {
   inset: 0;
   pointer-events: none;
   overflow: hidden;
+  z-index: 1;
 }
 
 .hero-wire-globe {
@@ -567,7 +568,7 @@ body.page-studio .site-header {
   text-align: center;
   max-width: 880px;
   margin: auto auto 0;
-  padding: clamp(32px, 6vh, 64px) 24px 20px;
+  padding: clamp(56px, 9vh, 92px) 24px 18px;
 }
 
 .hero-part {
@@ -599,12 +600,12 @@ body.page-studio .site-header {
 
 .hero-brand-tc {
   font-family: var(--font-serif-tc);
-  font-size: clamp(2rem, 4.1vw, 3.25rem);
+  font-size: clamp(1.9rem, 3.8vw, 3rem);
   font-weight: 600;
   letter-spacing: 0.14em;
-  line-height: 1.25;
+  line-height: 1.2;
   color: var(--c-ink);
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 
 .hero-lead {
@@ -1588,8 +1589,8 @@ body.page-studio .site-header {
    ========================================================================== */
 .cases-archive {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 32px;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
   align-items: center;
   padding: 36px;
   border-radius: var(--radius-lg);
@@ -1992,7 +1993,7 @@ body.page-studio .site-header {
 
 .qr-card__frame {
   width: min(260px, 100%);
-  margin: 22px auto 18px;
+  margin: 14px auto 18px;
   padding: 16px;
   border-radius: var(--radius-md);
   background: var(--c-white);
@@ -2173,6 +2174,103 @@ body.page-studio .site-header {
 }
 
 /* ==========================================================================
+   Brand Illustrations (true transparent PNGs — clean on every surface)
+   ========================================================================== */
+.brand-illust {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.hero-bg-avatar {
+  position: absolute;
+  left: 50%;
+  top: clamp(78px, 11.5vh, 112px);
+  transform: translateX(-50%);
+  width: clamp(290px, 31vw, 410px);
+  height: auto;
+  opacity: 0.24;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.cta-banner-wrap {
+  width: min(100% - 32px, 980px);
+  margin: 0 auto;
+  padding-bottom: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-banner-illust {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: -4px;
+}
+
+.cta-floor-rule {
+  position: relative;
+  z-index: 3;
+  height: 3px;
+  width: 100%;
+  background: var(--c-slate);
+}
+
+.page-hero__illust {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 96px;
+  height: auto;
+  opacity: 0.94;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media (max-width: 1120px) {
+  .page-hero__illust {
+    display: none;
+  }
+}
+
+.story-avatar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 10px 8px;
+  margin-bottom: 10px;
+}
+
+.story-avatar {
+  width: 118px;
+  height: auto;
+  transform: scaleX(-1);
+}
+
+.cases-banner-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.cases-banner-illust {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  display: block;
+}
+
+.qr-avatar {
+  width: 96px;
+  height: auto;
+  margin: 10px auto 0;
+  position: relative;
+  z-index: 2;
+}
+
+/* ==========================================================================
    Scroll Reveal Motion
    ========================================================================== */
 .reveal {
@@ -2228,6 +2326,9 @@ body.page-studio .site-header {
     flex-direction: row;
     overflow-x: auto;
     padding-bottom: 6px;
+  }
+  .story-avatar-wrap {
+    display: none;
   }
   .story-nav__link {
     flex-shrink: 0;
